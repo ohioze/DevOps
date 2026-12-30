@@ -382,7 +382,6 @@ function generateResumePdf() {
   role('Nigerian Air Force | Aircraft Maintenance Technician', 'Dec 2018 – Oct 2020');
 
   section('Education');
-  role('Dallas College | A.A.S., Cybersecurity', 'Jan 2022 – May 2025');
   role('University of Salford | B.Eng., Aerospace / Aeronautical Engineering', 'Sep 2014 – Jul 2018');
   doc.setFont('helvetica', 'italic');
   doc.setFontSize(8.8);
