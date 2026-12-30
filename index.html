@@ -3,200 +3,317 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="John Isemede, DevOps Engineer at LSEG in St. Louis. AWS, Terraform, CI/CD automation, Linux and production reliability." />
   <title>John Isemede | DevOps and Cloud Engineering</title>
+  <meta name="description" content="John Isemede, Senior Associate DevOps Engineer at LSEG in St. Louis. AWS, Terraform, CI/CD automation, Linux and production reliability." />
   <link rel="canonical" href="https://ohioze.github.io/DevOps/" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-  <meta name="theme-color" content="#07110d" />
+  <meta name="theme-color" content="#0b0d24" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="John Isemede | DevOps and Cloud Engineering" />
-  <meta property="og:description" content="John Isemede, DevOps Engineer at LSEG in St. Louis. AWS, Terraform, CI/CD automation, Linux and production reliability." />
+  <meta property="og:description" content="Senior Associate DevOps Engineer in St. Louis. AWS, Terraform, CI/CD automation, Linux and production reliability." />
   <meta property="og:url" content="https://ohioze.github.io/DevOps/" />
   <meta property="og:image" content="https://ohioze.github.io/DevOps/social-preview.png" />
   <meta name="twitter:card" content="summary_large_image" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261230-1" />
+  <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="site.css?v=20261230-6" />
+  <script>
+    // Motion is an extra. The page stays fully readable when it is off, unsupported, or a script fails.
+    if (matchMedia('(prefers-reduced-motion: no-preference)').matches && 'IntersectionObserver' in window) {
+      document.documentElement.classList.add('motion');
+      setTimeout(function () { if (!window.siteReady) document.documentElement.classList.remove('motion'); }, 3500);
+    }
+  </script>
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="#top"><span>&gt;_</span> JOHN.ISEMEDE</a>
-    <nav class="desktop-nav" aria-label="Main">
-      <a href="#impact">Impact</a>
-      <a href="#automation">Automation</a>
-      <a href="#projects">Work</a>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a class="brand" href="#top">John Isemede</a>
+    <nav id="menu" aria-label="Main">
+      <a href="#showcase">Showcase</a>
+      <a href="#work">Work</a>
       <a href="#code">Code</a>
-      <a href="#experience">Experience</a>
-      <a href="#aviation">Aviation</a>
-      <a href="#education">Education</a>
+      <a href="#path">Experience</a>
       <a href="#contact">Contact</a>
     </nav>
-    <button type="button" class="menu-btn" aria-expanded="false">Menu</button>
+    <button type="button" class="pill resume">Résumé</button>
+    <button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <i class="progress" aria-hidden="true"></i>
   </header>
 
-  <main id="top">
-    <section class="hero section-shell">
-      <div class="eyebrow"><span class="status-dot"></span> DEVOPS ENGINEER · AWS CERTIFIED · ST. LOUIS</div>
-      <div class="hero-grid">
-        <div>
-          <h1>I build reliable infrastructure and remove manual risk from production.</h1>
-          <p class="hero-copy">I’m a DevOps Engineer at LSEG, supporting financial services platforms with AWS, Terraform, GitLab CI/CD, Linux and Python/Bash automation. I focus on repeatable deployments, actionable monitoring and reliable production operations.</p>
-          <div class="hero-actions">
-            <a class="btn primary" href="#projects">Explore my work</a>
-            <a class="btn ghost resume-download" href="#">Download résumé</a>
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="flyby">
+        <div class="sky" aria-hidden="true">
+          <img class="ground" src="media/day/ground.webp" srcset="media/day/ground-small.webp 1300w, media/day/ground.webp 2600w" sizes="(max-width: 899px) 190vw, 125vw" width="2600" height="1451" alt="" fetchpriority="high" />
+          <div class="jet"><img src="media/jet/l/00.webp" srcset="media/jet/s/00.webp 900w, media/jet/l/00.webp 1500w" sizes="(max-width: 899px) 112vw, 62vw" width="1500" height="755" alt="" fetchpriority="high" /><canvas width="1500" height="755"></canvas></div>
+          <img class="near" src="media/day/near.webp" width="1124" height="680" alt="" />
+        </div>
+        <div class="wrap hero-copy">
+          <p class="role">Senior Associate DevOps Engineer at LSEG</p>
+          <h1><span>I kept aircraft flying.</span> <span>Now I keep production running.</span></h1>
+          <p class="lead">I build AWS infrastructure and delivery pipelines for financial platforms, with the same discipline I learned maintaining C‑130s and Boeing 737s.</p>
+          <p class="cta"><a class="btn" href="#showcase">See how I ship</a><button type="button" class="btn line resume">Download résumé</button></p>
+        </div>
+        <div class="wrap legs" aria-hidden="true">
+          <p><b>First, aircraft.</b> Maintaining C‑130s, 737s and business jets, 2018 to 2021.</p>
+          <p><b>Now, production.</b> AWS delivery for financial platforms, since 2025.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="show" id="showcase">
+      <div class="wrap show-head">
+        <h2 data-r>From infrastructure to production</h2>
+        <p data-r>I owned my assigned part of this delivery work, from infrastructure and automation through validation, testing and production deployment. Scroll to send a change through it.</p>
+      </div>
+      <div class="track">
+        <div class="stage">
+          <div class="rig" aria-hidden="true">
+            <div class="monitor"><div class="glass">
+              <div class="win portal">
+                <header><b class="mark">Developer portal</b><span class="find"><svg viewBox="0 0 24 24"><path d="M17 10.500a6.500 6.500 0 1 1-13 0 6.500 6.500 0 0 1 13 0zM15.500 15.500 20 20"/></svg>Search services</span><span class="ava">JI</span></header>
+                <div class="cols">
+                  <div class="side"><span><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Home</span><span><svg viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg>Catalog</span><span class="on"><svg viewBox="0 0 24 24"><path d="M5 15c0-6 4-11 14-11 0 10-5 14-11 14zM5 19l3-3M15 9h.01"/></svg>Pipelines</span><span><svg viewBox="0 0 24 24"><path d="m12 3 8 4.500v9L12 21l-8-4.500v-9zM4 7.500l8 4.500 8-4.500M12 12v9"/></svg>Packages</span><span><svg viewBox="0 0 24 24"><path d="M12 3 4.500 6v5.500c0 4.500 3 8 7.500 9.500 4.500-1.500 7.500-5 7.500-9.500V6zM8.500 12l2.500 2.500 4.500-5"/></svg>Security</span><span><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6zM15 3v4h4"/></svg>Docs</span></div>
+                  <div class="body">
+                    <p class="title"><b>nightly-files</b><span class="run" data-run>Waiting</span></p>
+                    <div class="route"><i class="rail"><b></b></i><span class="node" data-go="0"><i><svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.500 4l-3 16"/></svg></i><b>Code</b><small></small></span><span class="node" data-go="1"><i><svg viewBox="0 0 24 24"><path d="M6 7.400v9.200M18 11.400c0 4-6 3.600-10.500 5.700M8.400 5a2.400 2.400 0 1 1-4.800 0 2.400 2.400 0 0 1 4.800 0zM8.400 19a2.400 2.400 0 1 1-4.800 0 2.400 2.400 0 0 1 4.800 0zM20.400 9a2.400 2.400 0 1 1-4.800 0 2.400 2.400 0 0 1 4.800 0z"/></svg></i><b>GitLab CI/CD</b><small></small></span><span class="node" data-go="2"><i><svg viewBox="0 0 24 24"><path d="M12 3 4.500 6v5.500c0 4.500 3 8 7.500 9.500 4.500-1.500 7.500-5 7.500-9.500V6zM8.500 12l2.500 2.500 4.500-5"/></svg></i><b>Security checks</b><small></small></span><span class="node" data-go="3"><i><svg viewBox="0 0 24 24"><path d="m12 3 8 4.500v9L12 21l-8-4.500v-9zM4 7.500l8 4.500 8-4.500M12 12v9"/></svg></i><b>Artifacts</b><small></small></span><span class="node" data-go="4"><i><svg viewBox="0 0 24 24"><path d="M4 5l5 3v6l-5-3zM10.500 8.700l5 3v6l-5-3zM21 8.500l-4.500 3v6l4.500-3z"/></svg></i><b>Terraform</b><small></small></span></div>
+                    <div class="panes">
+                <section class="pane def">
+                  <p class="ph"><b>Move the nightly run to 2 AM and encrypt it</b><span class="tag">feature/nightly-files into main</span></p>
+                  <pre class="codebox"><span class="ln " data-at="0.05">resource <q>"aws_scheduler_schedule"</q> <q>"run"</q> {</span><span class="ln " data-at="0.14">  name                = <q>"nightly-files"</q></span><span class="ln del" data-at="0.23">- schedule_expression = <q>"cron(0 3 * * ? *)"</q></span><span class="ln add" data-at="0.32">+ schedule_expression = <q>"cron(0 2 * * ? *)"</q></span><span class="ln add" data-at="0.41">+ kms_key_arn         = module.kms.key_arn</span><span class="ln " data-at="0.5">  target { arn        = module.lambda.arn }</span><span class="ln " data-at="0.59">}</span></pre>
+                  <p class="pf" data-at=".8"><i class="st on"><svg viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></i>Reviewed, ready to run</p>
+                </section>
+                <section class="pane">
+                  <p class="ph"><b>Pipeline for testing</b><span class="tag">target: testing, us-east-1</span></p>
+                  <ul class="jobs"><li data-at="0.12"><i class="st"><svg viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></i><b>Validate inputs</b><span>environment and version</span><em>Passed</em></li><li data-at="0.32"><i class="st"><svg viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></i><b>Authenticate</b><span>short-lived role, no stored keys</span><em>Passed</em></li><li data-at="0.52"><i class="st"><svg viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></i><b>Lint and format</b><span>Terraform and Python</span><em>Passed</em></li><li data-at="0.72"><i class="st"><svg viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></i><b>Unit tests</b><span>application package</span><em>Passed</em></li></ul>
+                </section>
+                <section class="pane">
+                  <p class="ph"><b>Security checks</b><span class="tag">must pass before deploy</span></p>
+                  <ul class="jobs"><li data-at="0.1"><i class="st"><svg viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></i><b>Secrets in code</b><span>none found</span><em>Clear</em></li><li data-at="0.3"><i class="st"><svg viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></i><b>Dependencies</b><span>no critical issues</span><em>Clear</em></li><li data-at="0.5"><i class="st"><svg viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></i><b>Infrastructure policy</b><span>encryption on, nothing public</span><em>Clear</em></li><li data-at="0.7"><i class="st"><svg viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></i><b>Package signature</b><span>matches the build</span><em>Verified</em></li></ul>
+                </section>
+                <section class="pane">
+                  <p class="ph"><b>Approved packages</b><span class="tag">artifact repository</span></p>
+                  <ul class="pkgs"><li data-at=".1"><i><svg viewBox="0 0 24 24"><path d="m12 3 8 4.500v9L12 21l-8-4.500v-9zM4 7.500l8 4.500 8-4.500M12 12v9"/></svg></i><b>file-runner 1.8.0</b><span>approved for release</span><em>Selected</em></li><li data-at=".22"><i><svg viewBox="0 0 24 24"><path d="m12 3 8 4.500v9L12 21l-8-4.500v-9zM4 7.500l8 4.500 8-4.500M12 12v9"/></svg></i><b>file-runner 1.7.3</b><span>kept for rollback</span><em class="q">Previous</em></li></ul>
+                  <ul class="jobs slim"><li data-at="0.45"><i class="st"><svg viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></i><b>development.yaml</b><span>schema</span><em>Valid</em></li><li data-at="0.58"><i class="st"><svg viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></i><b>testing.yaml</b><span>schema</span><em>Valid</em></li><li data-at="0.71"><i class="st"><svg viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></i><b>production.yaml</b><span>schema</span><em>Valid</em></li></ul>
+                </section>
+                <section class="pane">
+                  <p class="ph"><b>Terraform plan, then apply</b><span class="tag">testing</span></p>
+                  <pre class="term"><span class="ln cmd" data-at="0.04">$ terraform plan</span><span class="ln add" data-at="0.14">+ module.kms.aws_kms_key.files</span><span class="ln add" data-at="0.2">+ module.storage.aws_s3_bucket.files</span><span class="ln add" data-at="0.26">+ module.lambda.aws_lambda_function.runner</span><span class="ln add" data-at="0.32">+ module.network.aws_lb.internal</span><span class="ln sum" data-at="0.42">Plan: 7 to add, 0 to change, 0 to destroy.</span><span class="ln cmd" data-at="0.55">$ terraform apply reviewed.tfplan</span><span class="ln ok" data-at="0.82">Apply complete.</span></pre>
+                </section>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="win aws">
+                <header><b class="mark">AWS</b><span class="find"><svg viewBox="0 0 24 24"><path d="M17 10.500a6.500 6.500 0 1 1-13 0 6.500 6.500 0 0 1 13 0zM15.500 15.500 20 20"/></svg>Search services</span><span class="reg">N. Virginia</span></header>
+                <div class="cols">
+                  <div class="side"><small>Managed by Terraform</small><span class="svc" data-svcgo="0"><i><svg viewBox="0 0 24 24"><path d="M7 4h3.500L18 20h2M11.500 11 6 20"/></svg></i>Lambda</span><span class="svc" data-svcgo="1"><i><svg viewBox="0 0 24 24"><path d="M19.500 6c0 1.400-3.400 2.500-7.500 2.500S4.500 7.400 4.500 6 7.900 3.500 12 3.500s7.500 1.100 7.500 2.500zM4.500 6l2 13c.3 1.300 10.700 1.300 11 0l2-13"/></svg></i>S3</span><span class="svc" data-svcgo="2"><i><svg viewBox="0 0 24 24"><path d="M12 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0zM12 12h9M18 12v4M15 12v3"/></svg></i>KMS</span><span class="svc" data-svcgo="3"><i><svg viewBox="0 0 24 24"><path d="M15.500 8a3.500 3.500 0 1 1-7 0 3.500 3.500 0 0 1 7 0zM5 20c.5-4.500 3.500-6.500 7-6.500s6.500 2 7 6.500"/></svg></i>IAM</span><span class="svc" data-svcgo="4"><i><svg viewBox="0 0 24 24"><path d="M20.500 12a8.500 8.500 0 1 1-17 0 8.500 8.500 0 0 1 17 0zM12 7v5l3.500 2"/></svg></i>EventBridge</span><span class="svc" data-svcgo="5"><i><svg viewBox="0 0 24 24"><path d="M4 8.500h15l-4-4M20 15.500H5l4 4"/></svg></i>Transfer</span><span class="svc" data-svcgo="6"><i><svg viewBox="0 0 24 24"><path d="M7 12h10M7 11l10-5.500M7 13l10 5.500M7 12a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM21 5a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM21 12a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM21 19a2 2 0 1 1-4 0 2 2 0 0 1 4 0z"/></svg></i>Load balancer</span></div>
+                  <div class="body"><div class="panes">
+                <section class="pane view def">
+                  <p class="crumbs">Lambda <s></s> file-runner</p><p class="ph"><b>file-runner</b><span class="stat">Active</span></p>
+                  <div class="flowmap"><span class="bx "><i><svg viewBox="0 0 24 24"><path d="M20.500 12a8.500 8.500 0 1 1-17 0 8.500 8.500 0 0 1 17 0zM12 7v5l3.500 2"/></svg></i><b>EventBridge</b><small>trigger</small></span><i class="wire"></i><span class="bx hot"><i><svg viewBox="0 0 24 24"><path d="M7 4h3.500L18 20h2M11.500 11 6 20"/></svg></i><b>file-runner</b><small>version 1.8.0</small></span><i class="wire"></i><span class="bx "><i><svg viewBox="0 0 24 24"><path d="M19.500 6c0 1.400-3.400 2.500-7.500 2.500S4.500 7.400 4.500 6 7.900 3.500 12 3.500s7.500 1.100 7.500 2.500zM4.500 6l2 13c.3 1.300 10.700 1.300 11 0l2-13"/></svg></i><b>S3</b><small>destination</small></span></div><pre class="codebox lite"><span class="ln"><u>def</u> handler(event, context):</span><span class="ln">    batch = event[<q>"batch"</q>]</span><span class="ln">    files = collect(batch)</span><span class="ln">    <u>return</u> store(files, <q>"processed/"</q>)</span></pre><p class="note"><i class="dotg"></i>Last run succeeded</p>
+                </section>
+                <section class="pane view">
+                  <p class="crumbs">S3 <s></s> sample-files</p><p class="ph"><b>sample-files</b><span class="stat">Private</span></p>
+                  <ul class="tbl"><li class="th"><span>Name</span><span>Size</span><span>Encryption</span></li><li><span>incoming/</span><span>folder</span><span></span></li><li><span>processed/orders.csv</span><span>4.2 MB</span><span>KMS</span></li><li><span>processed/prices.csv</span><span>1.1 MB</span><span>KMS</span></li><li><span>archive/</span><span>folder</span><span></span></li></ul><p class="note"><i class="dotg"></i>Public access is blocked, versions are kept</p>
+                </section>
+                <section class="pane view">
+                  <p class="crumbs">KMS <s></s> alias/sample-files</p><p class="ph"><b>alias/sample-files</b><span class="stat">Enabled</span></p>
+                  <div class="crypt"><p><small>Before</small><b>orders.csv</b></p><i class="keyb"><svg viewBox="0 0 24 24"><path d="M12 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0zM12 12h9M18 12v4M15 12v3"/></svg></i><p><small>Stored as</small><b class="scr" data-scr>9f3ac71e04</b></p></div><ul class="tbl duo"><li><span>Key rotation</span><span>On</span></li><li><span>Used by</span><span>S3, Lambda</span></li></ul><ul class="tbl act"><li class="th"><span>Recent use</span><span>What it did</span></li><li><span>S3</span><span>Encrypted orders.csv</span></li><li><span>Lambda</span><span>Read orders.csv</span></li></ul>
+                </section>
+                <section class="pane view">
+                  <p class="crumbs">IAM <s></s> file-runner-role</p><p class="ph"><b>file-runner-role</b><span class="stat">2 permissions</span></p>
+                  <pre class="codebox lite"><span class="ln"><q>"Effect"</q>: <q>"Allow"</q>,</span><span class="ln"><q>"Action"</q>: [<q>"s3:PutObject"</q>,</span><span class="ln">           <q>"kms:GenerateDataKey"</q>],</span><span class="ln"><q>"Resource"</q>: <q>"sample-files/*"</q></span></pre><ul class="perm"><li class="y">Write to the files bucket</li><li class="y">Encrypt with its key</li><li class="n">Delete anything</li><li class="n">Change permissions</li></ul>
+                </section>
+                <section class="pane view">
+                  <p class="crumbs">EventBridge <s></s> nightly-files</p><p class="ph"><b>nightly-files</b><span class="stat">Enabled</span></p>
+                  <div class="clock"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="54"/><path class="tick" d="M60 10v8M60 102v8M10 60h8M102 60h8"/><path class="hh" d="M60 60V32"/><path class="mm" d="M60 60V20"/></svg><div><small>Schedule</small><b>Every night at 2:00 AM</b><small>cron(0 2 * * ? *)</small></div></div><div class="flowmap"><span class="bx hot"><i><svg viewBox="0 0 24 24"><path d="M20.500 12a8.500 8.500 0 1 1-17 0 8.500 8.500 0 0 1 17 0zM12 7v5l3.500 2"/></svg></i><b>Rule</b><small>matches</small></span><i class="wire"></i><span class="bx "><i><svg viewBox="0 0 24 24"><path d="M7 4h3.500L18 20h2M11.500 11 6 20"/></svg></i><b>Lambda</b><small>target</small></span></div>
+                </section>
+                <section class="pane view">
+                  <p class="crumbs">Transfer <s></s> SFTP server</p><p class="ph"><b>SFTP server</b><span class="stat">Online</span></p>
+                  <ul class="xfer"><li><b>orders.csv</b><i><em></em></i><span>received</span></li><li><b>prices.csv</b><i><em></em></i><span>received</span></li><li><b>positions.csv</b><i><em></em></i><span>receiving</span></li></ul><p class="note"><i class="dotg"></i>Key-based sign-in only</p>
+                </section>
+                <section class="pane view">
+                  <p class="crumbs">Load balancer <s></s> internal-nlb</p><p class="ph"><b>internal-nlb</b><span class="stat">Active</span></p>
+                  <div class="lbmap"><span class="bx hot"><i><svg viewBox="0 0 24 24"><path d="M7 12h10M7 11l10-5.500M7 13l10 5.500M7 12a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM21 5a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM21 12a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM21 19a2 2 0 1 1-4 0 2 2 0 0 1 4 0z"/></svg></i><b>Network LB</b><small>TCP 443</small></span><svg viewBox="0 0 120 150" preserveAspectRatio="none"><path pathLength="100" d="M0 75C50 75 60 22 120 22"/><path pathLength="100" d="M0 75H120"/><path pathLength="100" d="M0 75C50 75 60 128 120 128"/></svg><ul><li><b>Target 1</b>zone a<em>Healthy</em></li><li><b>Target 2</b>zone b<em>Healthy</em></li><li><b>Target 3</b>zone c<em>Healthy</em></li></ul></div>
+                </section>
+                  </div></div>
+                </div>
+              </div>
+              <div class="win board">
+                <header><b class="mark">Release 1.8.0</b><span class="gate" data-gate>Waiting to start</span></header>
+                <div class="lane"><div class="env e1"><div class="slab"><p><b>Development</b><span class="ver"><s>1.7.3</s><em>1.8.0</em></span></p><div class="racks"><i><u></u></i><i><u></u></i><i><u></u></i><i><u></u></i><i><u></u></i><i><u></u></i></div><ul><li><i class="st"><svg viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></i>Deployed</li><li><i class="st"><svg viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></i>Smoke test</li></ul></div></div><div class="env e2"><div class="slab"><p><b>Testing</b><span class="ver"><s>1.7.3</s><em>1.8.0</em></span></p><div class="racks"><i><u></u></i><i><u></u></i><i><u></u></i><i><u></u></i><i><u></u></i><i><u></u></i></div><ul><li><i class="st"><svg viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></i>Same package</li><li><i class="st"><svg viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></i>Tests signed off</li></ul></div></div><div class="env e3"><div class="slab"><p><b>Production</b><span class="ver"><s>1.7.3</s><em>1.8.0</em></span></p><div class="racks"><i><u></u></i><i><u></u></i><i><u></u></i><i><u></u></i><i><u></u></i><i><u></u></i></div><ul><li><i class="st"><svg viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></i>Change approved</li><li><i class="st"><svg viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></i>Backup taken</li><li><i class="st"><svg viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></i>Services healthy</li></ul></div></div></div>
+                <p class="roll"><svg viewBox="0 0 24 24"><path d="m12 3 8 4.500v9L12 21l-8-4.500v-9zM4 7.500l8 4.500 8-4.500M12 12v9"/></svg><span data-roll>1.7.3 stays ready, so a rollback is one step.</span></p>
+              </div>
+            </div></div>
           </div>
-          <div class="social-row">
-            <a href="https://github.com/ohioze" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
-            <a href="https://www.linkedin.com/in/john-isemede-/" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a>
+          <ol class="steps">
+            <li class="on"><h3>Cloud delivery is a systems problem</h3><p>Infrastructure, application packages, configuration and promotion between environments all have to line up. The work was joining them into one delivery model.</p></li>
+            <li><h3>Choose the target, then authenticate</h3><p>GitLab CI/CD takes validated environment and application inputs, so every run says exactly what it will touch. Access is authenticated before anything moves.</p></li>
+            <li><h3>Check the change before it goes further</h3><p>Infrastructure, configuration and automated security checks run ahead of the deployment, while a problem is still cheap to fix.</p></li>
+            <li><h3>Pull approved, versioned packages</h3><p>Lambda packages come from an artifact repository by version. Settings for each environment live in structured config that is validated against a schema.</p></li>
+            <li><h3>Read the plan, then apply it</h3><p>Terraform modules describe the AWS parts and connect their dependencies. Each change is reviewed as a plan first and applied as a deliberate step.</p></li>
+            <li class="on-aws"><h3>The AWS services come up together</h3><p data-svc>Serverless, storage, encryption, identity, events, file transfer and network load balancing, all from the same reviewed code.</p></li>
+            <li><h3>Promote it one environment at a time</h3><p>Development, then testing, then production. Separate inputs keep the target explicit, so a change moves through the stages it was meant to.</p></li>
+            <li><h3>A passing job is one layer of proof</h3><p>I check the pipeline result, then the state of the deployed services, and I keep that separate from testing the application end to end.</p></li>
+          </ol>
+        </div>
+      </div>
+      <p class="wrap fine">Screens are my own illustrations with sample data. They are not any employer’s systems or internal architecture.</p>
+    </section>
+
+    <section class="tools" id="tools">
+      <div class="wrap">
+        <h2 data-r>The tools I work with, and what I use each one for</h2>
+        <div class="board3d">
+          <p class="readout" aria-live="polite" hidden><b></b><span></span></p>
+          <ul class="keys">
+            <li class="bank"><h3>Build</h3><ul><li><button type="button" class="key" aria-pressed="false"><span>AWS</span></button><p>Where the platforms I support run. I build and look after the infrastructure: Lambda, S3, KMS, IAM and load balancing.</p></li><li><button type="button" class="key" aria-pressed="false"><span>Terraform</span></button><p>How I describe that infrastructure in code. I read the plan first, then apply it.</p></li><li><button type="button" class="key" aria-pressed="false"><span>Ansible</span></button><p>Sets up, patches and deploys to servers the same way every time.</p></li></ul></li>
+            <li class="bank"><h3>Ship</h3><ul><li><button type="button" class="key" aria-pressed="false"><span>GitLab CI/CD</span></button><p>Runs each release: it checks the inputs, scans the change, then deploys it.</p></li><li><button type="button" class="key" aria-pressed="false"><span>Artifactory</span></button><p>Keeps the approved package versions, so a release pulls exactly the one it should.</p></li><li><button type="button" class="key" aria-pressed="false"><span>Jenkins</span></button><p>I built multi-branch pipelines with it in my own projects, and have worked on moving a project off it.</p></li></ul></li>
+            <li class="bank"><h3>Run</h3><ul><li><button type="button" class="key" aria-pressed="false"><span>Linux</span></button><p>The servers underneath. I patch them, check them and troubleshoot them.</p></li><li><button type="button" class="key" aria-pressed="false"><span>Kubernetes</span></button><p>I support workloads on it, and wrote a small Go tool that restarts them gracefully.</p></li><li><button type="button" class="key" aria-pressed="false"><span>Python, Bash</span></button><p>My scripts for provisioning, patching and deployments, so repeated work runs itself.</p></li></ul></li>
+            <li class="bank"><h3>Watch</h3><ul><li><button type="button" class="key" aria-pressed="false"><span>Datadog</span></button><p>My dashboards and alerts. They show which service needs attention.</p></li><li><button type="button" class="key" aria-pressed="false"><span>CloudWatch</span></button><p>The signals AWS gives about its own services, connected to my Datadog alerts.</p></li><li><button type="button" class="key" aria-pressed="false"><span>BigPanda</span></button><p>Joins related alerts into one incident, so the team works on one problem and not a pile of alerts.</p></li></ul></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="work" id="work">
+      <div class="wrap">
+        <h2 data-r>Production work, and how I check it</h2>
+        <p class="intro" data-r>These describe my part and how I validated it. Internal code and system names stay private.</p>
+        <div class="deck">
+          <article class="c1">
+            <div><h3>Moving scheduling workloads to AWS</h3><p>Enterprise scheduling moved from on-premises servers to Rundeck Enterprise on AWS, across several environments.</p></div>
+            <dl><dt>My part</dt><dd>Contributed to the migration, supported the rollout in each environment, and helped close a cloud connectivity gap.</dd><dt>How I checked it</dt><dd>Validated the new connectivity approach and deployment readiness before rollout.</dd></dl>
+            <div class="monitor art m1" aria-hidden="true"><div class="glass"><div class="win aws move"><header><b class="mark">Job scheduler</b><span class="reg">Rundeck on AWS</span></header>
+              <div class="hop2"><div class="old"><small>On-premises</small><i></i><i></i><i></i></div><div class="lane2"><b></b><b></b><b></b></div><div class="new"><small>AWS</small><i><svg viewBox="0 0 24 24"><path d="M20.500 12a8.500 8.500 0 1 1-17 0 8.500 8.500 0 0 1 17 0zM12 7v5l3.500 2"/></svg></i></div></div>
+              <ul class="sched"><li class="mv"><i><svg viewBox="0 0 24 24"><path d="M20.500 12a8.500 8.500 0 1 1-17 0 8.500 8.500 0 0 1 17 0zM12 7v5l3.500 2"/></svg></i><b>Nightly backup</b><span>1:00 AM</span><em><s>Moving</s><u>On AWS</u></em></li><li class="mv"><i><svg viewBox="0 0 24 24"><path d="M20.500 12a8.500 8.500 0 1 1-17 0 8.500 8.500 0 0 1 17 0zM12 7v5l3.500 2"/></svg></i><b>File transfer</b><span>2:00 AM</span><em><s>Moving</s><u>On AWS</u></em></li><li class="mv"><i><svg viewBox="0 0 24 24"><path d="M20.500 12a8.500 8.500 0 1 1-17 0 8.500 8.500 0 0 1 17 0zM12 7v5l3.500 2"/></svg></i><b>Report build</b><span>5:30 AM</span><em><s>Moving</s><u>On AWS</u></em></li><li class="mv"><i><svg viewBox="0 0 24 24"><path d="M20.500 12a8.500 8.500 0 1 1-17 0 8.500 8.500 0 0 1 17 0zM12 7v5l3.500 2"/></svg></i><b>Log cleanup</b><span>Sundays</span><em><s>Moving</s><u>On AWS</u></em></li></ul>
+              <p class="stops"><span class="mv"><i class="st"><svg viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></i>Development</span><span class="mv"><i class="st"><svg viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></i>Testing</span><span class="mv"><i class="st"><svg viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></i>Production</span></p></div></div></div>
+          </article>
+          <article class="c2">
+            <div><h3>Controlled releases for financial platforms</h3><p>Deployments stay repeatable, with the checks a production change needs.</p></div>
+            <dl><dt>My part</dt><dd>Maintain GitLab CI/CD workflows, run prechecks, back up database schemas and existing releases, and validate services after installation.</dd><dt>How I checked it</dt><dd>Coordinate release checks with developers, QA, infrastructure and security, then confirm service health against runbooks.</dd></dl>
+            <div class="monitor art m2" aria-hidden="true"><div class="glass"><div class="win rel"><header><b class="mark">Release checklist</b><span class="gate go">Window open</span></header><div class="pad"><ul class="jobs"><li><i class="st"><svg viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></i><b>Prechecks</b><span>services and disk</span><em>Done</em></li><li><i class="st"><svg viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></i><b>Schema backup</b><span>taken</span><em>Done</em></li><li><i class="st"><svg viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></i><b>Release saved</b><span>ready to restore</span><em>Done</em></li><li><i class="st"><svg viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></i><b>Install</b><span>version 1.8.0</span><em>Done</em></li><li><i class="st"><svg viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></i><b>Validate services</b><span>against the runbook</span><em>Done</em></li></ul></div></div></div></div>
+          </article>
+          <article class="c4">
+            <div><h3>Infrastructure that builds the same way twice</h3><p>Fewer manual differences between cloud environments and recurring tasks.</p></div>
+            <dl><dt>My part</dt><dd>Write Terraform for AWS and use Ansible, Python and Bash for provisioning, patching and deployments.</dd><dt>How I checked it</dt><dd>Review each change and validate configuration in the target environment, under change control for production.</dd></dl>
+            <div class="monitor art m3" aria-hidden="true"><div class="glass"><div class="win sh"><p class="bar"><i></i><i></i><i></i><span>patching</span></p><pre class="term"><span class="ln cmd">$ ansible-playbook patch.yml --check</span><span class="ln">PLAY [linux servers]</span><span class="ln ok">ok: gather facts</span><span class="ln add">changed: security updates</span><span class="ln ok">ok: service is running</span><span class="ln cmd">$ terraform plan</span><span class="ln sum">No changes. Your infrastructure matches the configuration.</span></pre></div></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="watch" id="monitoring">
+      <div class="wrap">
+        <h2 data-r>Monitoring that tells you what to do next</h2>
+        <div class="two">
+          <p data-r><b>My part</b>I build Datadog dashboards and alerts, connected with CloudWatch, AWS Health and BigPanda.</p>
+          <p data-r><b>How I checked it</b>I review the signals during real troubleshooting, then write down the findings and procedures for the team.</p>
+        </div>
+        <div class="monitor wide" aria-hidden="true"><div class="glass">
+          <div class="win dash">
+            <div class="nav"><i class="on"><svg viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg></i><i><svg viewBox="0 0 24 24"><path d="M7 12h10M7 11l10-5.500M7 13l10 5.500M7 12a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM21 5a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM21 12a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM21 19a2 2 0 1 1-4 0 2 2 0 0 1 4 0z"/></svg></i><i><svg viewBox="0 0 24 24"><path d="M20.500 12a8.500 8.500 0 1 1-17 0 8.500 8.500 0 0 1 17 0zM12 7v5l3.500 2"/></svg></i><i><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6zM15 3v4h4"/></svg></i><i><svg viewBox="0 0 24 24"><path d="M12 3 4.500 6v5.500c0 4.500 3 8 7.500 9.500 4.500-1.500 7.500-5 7.500-9.500V6zM8.500 12l2.500 2.500 4.500-5"/></svg></i></div>
+            <div class="dbody">
+              <header><b>Production overview</b><span class="tag">env: production</span><span class="tag live">Live</span></header>
+              <div class="tiles">
+                <p class="t1"><small>Services healthy</small><b data-up>12 of 12</b></p>
+                <p class="t2"><small>Response time</small><b data-lat>84 ms</b></p>
+                <p class="t3"><small>Open alerts</small><b data-open>0</b></p>
+              </div>
+              <div class="w chart"><p><b>Response time</b><span>alert line at 200 ms</span></p><canvas></canvas></div>
+              <div class="w hosts"><p><b>Hosts</b><span data-host>all healthy</span></p><div class="hex"><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i><i style="--n:4"></i><i style="--n:5"></i><i style="--n:6"></i><i style="--n:7"></i><i style="--n:8"></i><i style="--n:9"></i><i style="--n:10"></i><i style="--n:11"></i><i style="--n:12"></i><i style="--n:13"></i><i style="--n:14"></i><i style="--n:15"></i><i style="--n:16"></i></div></div>
+              <div class="w feed"><p><b>What happened</b></p><ol><li><i></i><span><b>Alert</b>Response time is above its limit</span></li><li><i></i><span><b>CloudWatch</b>One host is short of memory</span></li><li><i></i><span><b>BigPanda</b>Related alerts joined into one incident</span></li><li><i></i><span><b>Runbook</b>Host replaced, traffic moved</span></li><li><i></i><span><b>Recovered</b>Response time is back to normal</span></li></ol></div>
+              <div class="w logs"><p><b>Logs</b><span>live tail</span></p><pre data-logs>02:14:02 INFO  request served
+02:14:03 INFO  file stored
+02:14:05 INFO  health check passed
+02:14:06 INFO  request served</pre></div>
+            </div>
+          </div>
+        </div></div>
+        <p class="fine">My own illustration with sample data, in the style of a monitoring console.</p>
+      </div>
+    </section>
+
+    <section class="say">
+      <div class="wrap">
+        <p class="big" data-words>A deployment is not complete when the pipeline turns green. It is complete when production is healthy.</p>
+        <ul>
+          <li data-r>Automate repeated work, but understand the failure mode before automating it.</li>
+          <li data-r>Observability should help an engineer decide what to do next, not simply generate more alerts.</li>
+          <li data-r>Good DevOps means ownership across delivery, reliability, security, operations and recovery.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="code" id="code">
+      <div class="wrap">
+        <h2 data-r>Code you can open and read</h2>
+        <p class="intro" data-r>My own projects, outside my employer. Each one is checked automatically on every pull request.</p>
+        <div class="repos">
+          <a data-r href="https://github.com/ohioze/MYS3BUCKETPROJECT" target="_blank" rel="noreferrer"><div class="monitor mini" aria-hidden="true"><div class="glass"><div class="win sh"><p class="bar"><i></i><i></i><i></i><span>main.tf</span></p><pre class="codebox"><span class="ln "><u>resource</u> <q>"aws_s3_bucket_public_access_block"</q></span><span class="ln ">  <q>"site"</q> {</span><span class="ln ">  block_public_acls       = true</span><span class="ln ">  block_public_policy     = true</span><span class="ln ">  ignore_public_acls      = true</span><span class="ln ">  restrict_public_buckets = true</span><span class="ln ">}</span></pre></div></div></div><h3>Static site on private S3</h3><p>A private bucket behind CloudFront, with HTTPS, encryption and versioning. It replaces my first version, which used a public bucket.</p><span>Terraform, S3, CloudFront</span></a>
+          <a data-r href="https://github.com/ohioze/Figure_Assessment" target="_blank" rel="noreferrer"><div class="monitor mini" aria-hidden="true"><div class="glass"><div class="win sh"><p class="bar"><i></i><i></i><i></i><span>dry run</span></p><pre class="term"><span class="ln cmd">$ ./redeploy -match database -dry-run</span><span class="ln sum">would restart deployment</span><span class="ln ">  data/database-api</span><span class="ln sum">would restart statefulset</span><span class="ln ">  data/database</span><span class="ln "></span><span class="ln ok">Nothing was changed.</span></pre></div></div></div><h3>Rollout restart tool</h3><p>Finds the workloads behind matching pods and restarts each one gracefully. It has a dry run, and tests that need no cluster.</p><span>Go, client-go, Kubernetes</span></a>
+          <a data-r href="https://github.com/ohioze/DevOps" target="_blank" rel="noreferrer"><div class="monitor mini" aria-hidden="true"><div class="glass"><div class="win sh"><p class="bar"><i></i><i></i><i></i><span>pull request checks</span></p><ul class="jobs"><li><i class="st"><svg viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></i><b>Valid HTML</b><em>Passed</em></li><li><i class="st"><svg viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></i><b>Scripts parse</b><em>Passed</em></li><li><i class="st"><svg viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></i><b>Links work</b><em>Passed</em></li></ul></div></div></div><h3>This portfolio</h3><p>Every change is checked for broken markup and links before it can deploy. A weekly run catches links that break later.</p><span>GitHub Actions, GitHub Pages</span><small id="live" hidden></small></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="path" id="path">
+      <div class="wrap">
+        <h2 data-r>From the flight line to the cloud</h2>
+        <div class="flight">
+          <article data-r><p class="when" data-flap="JUL 2025|NOW"><span>Jul 2025 to present</span></p><div><h3>Senior Associate DevOps Engineer</h3><p class="where">LSEG, St. Louis</p><p>Support business-critical financial platforms across AWS infrastructure, CI/CD, automation, monitoring, incident response, patching and controlled production change.</p></div></article>
+          <article data-r><p class="when" data-flap="BEFORE|LSEG"><span>Before LSEG</span></p><div><h3>Projects and training</h3><p class="where">Self-directed</p><p>An information security certificate, boot camps and side projects under the name NoroTech: Jenkins pipelines with multi-branch builds, EC2, Ansible, and dashboards in Datadog and New Relic.</p></div></article>
+          <article data-r><p class="when" data-flap="OCT 2020|AUG 2021"><span>Oct 2020 to Aug 2021</span></p><div><h3>Aircraft Maintenance Technician</h3><p class="where">Air First</p><p>Scheduled and unscheduled maintenance on Boeing 737-200, 737-300 and 737-800, Bombardier, Embraer and King Air aircraft.</p></div></article>
+          <article data-r><p class="when" data-flap="DEC 2018|OCT 2020"><span>Dec 2018 to Oct 2020</span></p><div><h3>Aircraft Maintenance Technician</h3><p class="where">Nigerian Air Force</p><p>Preventative maintenance, phase inspections and corrective repairs on C-130 Hercules transport aircraft.</p></div></article>
+        </div>
+
+        <div class="same">
+          <img class="engine" src="media/engines.webp" width="1600" height="900" alt="Close view of a midnight blue business jet: three engines with polished intakes, and the tail" loading="lazy" />
+          <h3 data-r>Different machines, same routine</h3>
+          <div class="pairs">
+            <p data-r><b>Inspect</b><span>Monitor</span></p>
+            <p data-r><b>Diagnose</b><span>Detect</span></p>
+            <p data-r><b>Correct</b><span>Remediate</span></p>
+            <p data-r><b>Validate</b><span>Validate</span></p>
+            <p data-r><b>Return to service</b><span>Return to healthy</span></p>
           </div>
         </div>
+      </div>
+    </section>
 
-        <div class="terminal-card">
-          <div class="terminal-top"><span></span><span></span><span></span><small>john@devops:~</small></div>
-          <pre><code><span class="prompt">$</span> whoami
-John Isemede
-DevOps Engineer at LSEG
-
-<span class="prompt">$</span> cat focus.txt
-cloud_infrastructure
-infrastructure_as_code
-ci_cd_automation
-observability
-production_reliability
-security_and_compliance
-
-<span class="prompt">$</span> status
-<span class="success">● engineering for production</span></code></pre>
+    <section class="learn" id="study">
+      <div class="wrap">
+        <h2 data-r>Study and certification</h2>
+        <div class="gallery">
+          <figure class="frame degree" data-r><div class="fr"><img class="wood" src="media/frame-walnut.webp" width="1200" height="900" alt="" loading="lazy" /><div class="paper">
+            <!-- Real photo ready? Save it as media/degree.webp and add it right here: <img class="real" src="media/degree.webp" alt="..." /> It covers the text. -->
+            <img class="engrave" src="media/engrave.webp" width="900" height="525" alt="" loading="lazy" /><h3>B.Eng. in Aeronautical Engineering</h3><p>University of Salford</p><p class="yr">2014 to 2018</p></div><i class="shine" aria-hidden="true"></i></div><figcaption>Bachelor’s degree</figcaption></figure>
+          <figure class="frame project" data-r><div class="fr"><img class="wood" src="media/frame-walnut.webp" width="1200" height="900" alt="" loading="lazy" /><div class="paper pic"><img src="media/project-poster.webp" width="1400" height="961" alt="My final-year project poster, titled Airport Operations, dated 24 May 2018" loading="lazy" /></div><i class="shine" aria-hidden="true"></i></div><figcaption>Final-year project: Airport Operations, May 2018</figcaption></figure>
+          <figure class="frame awsc" data-r><div class="fr"><img class="wood" src="media/frame-black.webp" width="1200" height="900" alt="" loading="lazy" /><div class="paper">
+            <!-- Real photo ready? Save it as media/aws-badge.webp and add it right here: <img class="real" src="media/aws-badge.webp" alt="..." /> It covers the text. -->
+            <p class="kick">Certified in 2026</p><h3>AWS Certified Solutions Architect, Associate</h3><p>Architecture, networking, security and resilience</p></div><i class="shine" aria-hidden="true"></i></div><figcaption>Cloud certification</figcaption></figure>
+          <figure class="frame dallas" data-r><div class="fr"><img class="wood" src="media/frame-black.webp" width="1200" height="900" alt="" loading="lazy" /><div class="paper">
+            <!-- Real photo ready? Save it as media/dallas-certificate.webp and add it right here: <img class="real" src="media/dallas-certificate.webp" alt="..." /> It covers the text. -->
+            <h3>Information Security Certificate</h3><p>Dallas College</p><p class="yr">Dec 2023</p></div><i class="shine" aria-hidden="true"></i></div><figcaption>Security study</figcaption></figure>
         </div>
-      </div>
-
-      <div class="hero-stats">
-        <article><strong>AWS Certified</strong><span>Solutions Architect Associate, 2026</span></article>
-        <article><strong>AWS in production</strong><span>EC2, EKS, IAM, Lambda and Systems Manager at LSEG</span></article>
-        <article><strong>IaC</strong><span>Terraform, Ansible, CloudFormation, automation</span></article>
-        <article><strong>Aviation to DevOps</strong><span>safety-critical discipline applied to platform reliability</span></article>
+        <p class="fine">The framed text is a display made for this page, not a copy of the documents. The poster is a photo of my own project.</p>
       </div>
     </section>
 
-    <section id="impact" class="section-shell section-block">
-      <div class="section-heading"><p>01 · IMPACT</p><h2>Production engineering that reduces risk.</h2></div>
-      <div class="impact-grid">
-        <article class="feature-card large"><div class="card-icon">↗</div><p class="card-kicker">DELIVERY</p><h3>Production deployment ownership</h3><p>Operate within controlled production environments using lower environment validation, approvals, deployment evidence, business impact review, privileged access controls, monitoring, smoke checks, and recovery awareness.</p><div class="tags"><span>Change Management</span><span>Release Engineering</span><span>Production</span></div></article>
-        <article class="feature-card"><div class="card-icon">⌁</div><p class="card-kicker">AUTOMATION</p><h3>Manual work converted into repeatable workflows</h3><p>Build automation with Terraform, Ansible, GitLab CI/CD, Jenkins, GitHub Actions, Python, Bash, and PowerShell.</p></article>
-        <article class="feature-card"><div class="card-icon">◉</div><p class="card-kicker">OBSERVABILITY</p><h3>Monitoring designed around actionable signals</h3><p>Work with Datadog, CloudWatch, BigPanda, Prometheus, Grafana, ELK, and Azure Application Insights to improve visibility and operational response.</p></article>
-        <article class="feature-card"><div class="card-icon">▣</div><p class="card-kicker">DISCIPLINE</p><h3>Safety-critical mindset</h3><p>Aviation maintenance experience shaped a strong operating model around procedure, traceability, fault isolation, quality control, and reliability under pressure.</p></article>
+    <section class="dawn" id="contact">
+      <div class="scene" aria-hidden="true"><img class="ground" src="media/day/ground.webp" srcset="media/day/ground-small.webp 1300w, media/day/ground.webp 2600w" sizes="(max-width: 899px) 190vw, 100vw" width="2600" height="1451" alt="" loading="lazy" /><img class="away" src="media/jet/l/24.webp" srcset="media/jet/s/24.webp 900w, media/jet/l/24.webp 1500w" sizes="(max-width: 899px) 96vw, 50vw" width="1500" height="755" alt="" loading="lazy" /></div>
+      <div class="wrap">
+        <h2 data-r>Let’s talk about reliable delivery</h2>
+        <p data-r>I’m based in St. Louis, Missouri. Send me a message on LinkedIn, or read my code on GitHub.</p>
+        <p class="cta" data-r><a class="btn" href="https://www.linkedin.com/in/john-isemede-/" target="_blank" rel="noreferrer">Message me on LinkedIn</a><a class="btn line" href="https://github.com/ohioze" target="_blank" rel="noreferrer">GitHub</a><button type="button" class="btn line resume">Download résumé</button></p>
       </div>
     </section>
-
-    <section id="automation" class="section-shell section-block automation-section">
-      <div class="section-heading split-heading">
-        <div><p>02 · PRODUCTION AUTOMATION LAB</p><h2>Watch a release move from commit to healthy production.</h2></div>
-        <p class="section-note">An interactive browser simulation of a production delivery workflow, paired with the real deployment status of this portfolio from GitHub Actions.</p>
-      </div>
-
-      <div class="automation-topbar">
-        <div class="live-badge"><span class="pulse-dot"></span><span id="lab-state">AUTOMATION READY</span></div>
-        <button id="run-lab" class="lab-run-btn" type="button">▶ Run pipeline</button>
-        <button id="inject-incident" class="lab-secondary-btn" type="button">Inject incident</button>
-      </div>
-
-      <div class="pipeline-card">
-        <div class="pipeline-track" id="pipeline-track">
-          <div class="pipeline-stage" data-stage="0"><span class="stage-icon">⌘</span><strong>Commit</strong><small>Git</small></div><div class="pipeline-connector"></div>
-          <div class="pipeline-stage" data-stage="1"><span class="stage-icon">⚙</span><strong>Build</strong><small>CI</small></div><div class="pipeline-connector"></div>
-          <div class="pipeline-stage" data-stage="2"><span class="stage-icon">✓</span><strong>Test</strong><small>Quality</small></div><div class="pipeline-connector"></div>
-          <div class="pipeline-stage" data-stage="3"><span class="stage-icon">◆</span><strong>Security</strong><small>Scan</small></div><div class="pipeline-connector"></div>
-          <div class="pipeline-stage" data-stage="4"><span class="stage-icon">△</span><strong>IaC Plan</strong><small>Terraform</small></div><div class="pipeline-connector"></div>
-          <div class="pipeline-stage" data-stage="5"><span class="stage-icon">↗</span><strong>Deploy</strong><small>Production</small></div><div class="pipeline-connector"></div>
-          <div class="pipeline-stage" data-stage="6"><span class="stage-icon">◉</span><strong>Observe</strong><small>Datadog</small></div>
-        </div>
-      </div>
-
-      <div class="automation-grid">
-        <article class="lab-panel terminal-lab"><div class="lab-panel-head"><div><span class="panel-dot"></span><span class="panel-dot"></span><span class="panel-dot"></span></div><small>deploy-production.sh</small></div><div id="lab-terminal" class="lab-terminal" aria-live="polite"><div><span class="term-muted"># Click “Run pipeline” or wait for auto-run...</span></div></div></article>
-        <article class="lab-panel health-panel"><div class="lab-panel-title"><div><p class="card-kicker">SIMULATED SERVICE HEALTH</p><h3>Demo environment</h3></div><span id="overall-health" class="health-pill healthy">HEALTHY</span></div><div class="service-list"><div class="service-row" data-service="api"><span><i></i>API Gateway</span><strong>Healthy</strong></div><div class="service-row" data-service="cluster"><span><i></i>EKS Cluster</span><strong>Healthy</strong></div><div class="service-row" data-service="pipeline"><span><i></i>CI/CD Pipeline</span><strong>Passing</strong></div><div class="service-row" data-service="terraform"><span><i></i>Terraform State</span><strong>Synced</strong></div><div class="service-row" data-service="observability"><span><i></i>Observability</span><strong>Active</strong></div></div><div class="metric-grid"><div><span>Availability</span><strong id="metric-availability">99.99%</strong></div><div><span>p95 latency</span><strong id="metric-latency">84 ms</strong></div><div><span>Error rate</span><strong id="metric-errors">0.03%</strong></div><div><span>Replicas</span><strong id="metric-replicas">6 / 6</strong></div></div></article>
-        <article class="lab-panel incident-panel"><div class="lab-panel-title"><div><p class="card-kicker">SIMULATED INCIDENT RESPONSE</p><h3>Detection → recovery</h3></div><span id="incident-status" class="incident-pill idle">IDLE</span></div><div id="incident-feed" class="incident-feed"><div class="feed-event complete"><time>READY</time><span>Monitoring active. No production incidents.</span></div></div></article>
-        <article class="lab-panel live-deploy-panel"><div class="lab-panel-title"><div><p class="card-kicker">REAL CI/CD STATUS</p><h3>This portfolio</h3></div><span id="github-run-status" class="health-pill checking">CHECKING</span></div><p class="real-status-copy">Pulled live from the public GitHub Actions API for <code>ohioze/DevOps</code>.</p><dl class="deploy-details"><div><dt>Workflow</dt><dd id="deploy-workflow">Deploy portfolio to GitHub Pages</dd></div><div><dt>Run</dt><dd id="deploy-run">—</dd></div><div><dt>Commit</dt><dd id="deploy-sha">—</dd></div><div><dt>Updated</dt><dd id="deploy-time">—</dd></div></dl><a class="deploy-link" href="https://github.com/ohioze/DevOps/actions" target="_blank" rel="noreferrer">Inspect GitHub Actions ↗</a></article>
-      </div>
-      <p class="lab-disclaimer">Pipeline and incident sequences are interactive demonstrations. The GitHub Actions deployment status is live data from this portfolio’s real CI/CD workflow.</p>
-    </section>
-
-    <section id="projects" class="section-shell section-block">
-      <div class="section-heading split-heading"><div><p>03 · SELECTED WORK</p><h2>How I approach infrastructure and production delivery.</h2></div><p class="section-note">Professional examples describe my responsibilities and validation approach. Internal code, system identifiers and operational evidence are not published here.</p></div>
-      <div class="project-list"><article class="project-row"><div class="project-number">01</div><div class="project-main"><p class="card-kicker">AWS · CLOUD DELIVERY · END TO END OWNERSHIP</p><h3>Owned cloud delivery from infrastructure through production</h3><dl class="case-details"><dt>Goal</dt><dd>Deliver an assigned cloud workflow through preproduction validation, testing, and production deployment.</dd><dt>My contribution</dt><dd>Owned the work end to end, bringing infrastructure as code, configuration, application artifacts, security controls, and automated delivery together.</dd><dt>Validation</dt><dd>Validated the workflow across delivery stages and prepared the production rollout.</dd></dl></div><div class="project-tech"><span>AWS</span><span>Terraform</span><span>Ansible</span><span>GitLab CI/CD</span><span>Artifactory</span><span>Vault</span></div></article><article class="project-row"><div class="project-number">02</div><div class="project-main"><p class="card-kicker">AWS · PLATFORM MIGRATION</p><h3>Moving scheduling workloads to AWS</h3><dl class="case-details"><dt>Goal</dt><dd>Migrate enterprise scheduling workloads from an on-premises environment to AWS Rundeck Enterprise across multiple environments.</dd><dt>My contribution</dt><dd>Contributed to the migration, supported rollout across multiple environments, and helped resolve a cloud connectivity gap.</dd><dt>Validation</dt><dd>Validated the revised connectivity approach and deployment readiness before rollout.</dd></dl></div><div class="project-tech"><span>AWS</span><span>Rundeck</span><span>Networking</span><span>Validation</span></div></article><article class="project-row"><div class="project-number">03</div><div class="project-main"><p class="card-kicker">CI/CD · RELEASE ENGINEERING</p><h3>Controlled delivery for financial platforms</h3><dl class="case-details"><dt>Goal</dt><dd>Keep deployments repeatable while maintaining the checks needed for production changes.</dd><dt>My contribution</dt><dd>Maintain GitLab CI/CD workflows with environment specific configuration and validation. Perform deployment prechecks, back up database schemas and existing releases, verify configuration and validate services after installation.</dd><dt>Validation</dt><dd>Coordinate release checks with developers, QA, infrastructure and security teams. Use postdeployment service validation and runbooks to support production readiness.</dd></dl></div><div class="project-tech"><span>GitLab CI/CD</span><span>Python</span><span>Bash</span><span>Runbooks</span></div></article><article class="project-row"><div class="project-number">04</div><div class="project-main"><p class="card-kicker">OBSERVABILITY · PRODUCTION SUPPORT</p><h3>Actionable monitoring and troubleshooting</h3><dl class="case-details"><dt>Goal</dt><dd>Give engineers useful signals for detecting and investigating infrastructure and service issues.</dd><dt>My contribution</dt><dd>Build Datadog dashboards and alerts, connecting monitoring with CloudWatch, AWS Health and BigPanda. Use Linux and cloud troubleshooting alongside deployment and operational context.</dd><dt>Validation</dt><dd>Review monitoring signals and service checks during troubleshooting, then document findings and operational procedures for the team.</dd></dl></div><div class="project-tech"><span>Datadog</span><span>CloudWatch</span><span>BigPanda</span><span>Linux</span></div></article><article class="project-row"><div class="project-number">05</div><div class="project-main"><p class="card-kicker">INFRASTRUCTURE AS CODE · AWS</p><h3>Repeatable infrastructure operations</h3><dl class="case-details"><dt>Goal</dt><dd>Reduce manual configuration differences across cloud environments and recurring operational tasks.</dd><dt>My contribution</dt><dd>Develop Terraform infrastructure configurations and use Ansible, Python and Bash for provisioning, patching and deployments. Support EC2, IAM, storage, secure connectivity and Linux operations.</dd><dt>Validation</dt><dd>Review changes and validate configuration and services in the target environment, using controlled change procedures for production.</dd></dl></div><div class="project-tech"><span>Terraform</span><span>Ansible</span><span>AWS</span><span>Automation</span></div></article></div>
-    </section>
-
-    <section id="code" class="section-shell section-block">
-      <div class="section-heading split-heading"><div><p>04 · PUBLIC CODE</p><h2>Projects you can open and read.</h2></div><p class="section-note">My own work, outside my employer. Each one is checked automatically on every pull request.</p></div>
-      <div class="project-list">
-        <article class="project-row"><div class="project-number">01</div><div class="project-main"><p class="card-kicker">TERRAFORM · AWS</p><h3><a class="code-link" href="https://github.com/ohioze/MYS3BUCKETPROJECT" target="_blank" rel="noreferrer">Static site on private S3 ↗</a></h3><p>A private S3 bucket behind CloudFront, with HTTPS, encryption and versioning. It replaces my first version, which used a public bucket.</p></div><div class="project-tech"><span>Terraform</span><span>S3</span><span>CloudFront</span><span>GitHub Actions</span></div></article>
-        <article class="project-row"><div class="project-number">02</div><div class="project-main"><p class="card-kicker">GO · KUBERNETES</p><h3><a class="code-link" href="https://github.com/ohioze/Figure_Assessment" target="_blank" rel="noreferrer">Rollout restart tool ↗</a></h3><p>Finds the workloads behind matching pods and restarts each one gracefully. It has a dry run and tests that need no cluster.</p></div><div class="project-tech"><span>Go</span><span>client-go</span><span>Kubernetes</span><span>Tests</span></div></article>
-        <article class="project-row"><div class="project-number">03</div><div class="project-main"><p class="card-kicker">CI/CD · THIS SITE</p><h3><a class="code-link" href="https://github.com/ohioze/DevOps" target="_blank" rel="noreferrer">This portfolio ↗</a></h3><p>Each change is checked for broken markup and links before it can deploy. A weekly run catches links that break later.</p></div><div class="project-tech"><span>GitHub Actions</span><span>GitHub Pages</span></div></article>
-      </div>
-    </section>
-
-    <section id="stack" class="section-shell section-block">
-      <div class="section-heading"><p>05 · SKILLS</p><h2>Tools are implementation details. Reliability is the goal.</h2></div>
-      <div class="stack-grid">
-        <article><h3>Cloud & Infrastructure</h3><div class="skill-cloud"><span>AWS</span><span>Azure</span><span>AWS Outposts</span><span>EC2</span><span>VPC</span><span>IAM</span><span>SSM</span><span>CloudWatch</span></div></article>
-        <article><h3>Infrastructure & Automation</h3><div class="skill-cloud"><span>Terraform</span><span>Ansible</span><span>CloudFormation</span><span>Python</span><span>Bash</span><span>PowerShell</span><span>YAML</span></div></article>
-        <article><h3>CI/CD & Release</h3><div class="skill-cloud"><span>GitLab CI/CD</span><span>GitHub Actions</span><span>Jenkins</span><span>Deployment Automation</span><span>Release Management</span></div></article>
-        <article><h3>Containers & Platforms</h3><div class="skill-cloud"><span>Docker</span><span>Kubernetes</span><span>Amazon EKS</span><span>NGINX</span><span>Containerized Deployments</span></div></article>
-        <article><h3>Observability & Reliability</h3><div class="skill-cloud"><span>Datadog</span><span>Prometheus</span><span>Grafana</span><span>ELK</span><span>BigPanda</span><span>Application Insights</span><span>RCA</span></div></article>
-        <article><h3>Security & Operations</h3><div class="skill-cloud"><span>IAM</span><span>Least Privilege</span><span>TLS</span><span>SSH</span><span>Linux</span><span>Windows Server</span><span>RDP</span><span>SOC 2</span></div></article>
-      </div>
-    </section>
-
-    <section id="experience" class="section-shell section-block">
-      <div class="section-heading"><p>06 · EXPERIENCE</p><h2>From safety-critical aircraft maintenance to cloud and platform operations.</h2></div>
-      <div class="timeline">
-        <article class="timeline-item"><div class="timeline-date">JUL 2025 → PRESENT</div><div class="timeline-body"><div class="role-line"><h3>DevOps Engineer · Senior Associate</h3><span class="role-pill">LSEG</span></div><p>Own and support DevOps and production operations for business-critical financial platforms across cloud infrastructure, CI/CD, automation, monitoring, incident response, security, patching, and controlled production change.</p><div class="achievement"><strong>Selected scope</strong><span>AWS, Azure, Terraform, Ansible, GitLab CI/CD, Datadog, CloudWatch, Systems Manager, Docker, Kubernetes, Linux, Windows Server.</span></div></div></article>
-        <article class="timeline-item"><div class="timeline-date">BEFORE LSEG</div><div class="timeline-body"><div class="role-line"><h3>Projects and training</h3><span class="role-pill">Self-directed</span></div><p>Moved from aviation into DevOps through an information security certificate, boot camps and hands-on side projects under the name NoroTech, building Jenkins pipelines with multi-branch builds, running EC2, automating with Ansible and making dashboards in Datadog and New Relic.</p></div></article>
-        <article class="timeline-item"><div class="timeline-date">OCT 2020 → AUG 2021</div><div class="timeline-body"><div class="role-line"><h3>Aircraft Maintenance Technician</h3><span class="role-pill">Air First</span></div><p>Performed scheduled and unscheduled maintenance across a diverse fleet of commercial and private aircraft, including Boeing 737-200, 737-300, 737-800, Bombardier, Embraer, and King Air models in a safety-critical environment.</p><div class="achievement"><strong>Core strengths built here</strong><span>Structured troubleshooting, root cause analysis, corrective action, audit readiness, and strict adherence to aviation regulatory standards.</span></div></div></article>
-        <article class="timeline-item"><div class="timeline-date">DEC 2018 → OCT 2020</div><div class="timeline-body"><div class="role-line"><h3>Aircraft Maintenance Technician</h3><span class="role-pill">Nigerian Air Force</span></div><p>Supported military operational readiness by performing preventative maintenance, phase inspections, and corrective repairs on C-130 Hercules transport aircraft under strict military governance and safety protocols.</p><div class="achievement"><strong>Core strengths built here</strong><span>Procedural traceability, quality control, fault isolation, technical manual usage, escalation discipline, and execution under pressure.</span></div></div></article>
-      </div>
-    </section>
-
-    <section id="aviation" class="section-shell section-block aviation-section">
-      <div class="section-heading split-heading">
-        <div><p>07 · AVIATION STORY</p><h2>From aircraft reliability to platform reliability.</h2></div>
-        <p class="section-note">The discipline and technical standards that shaped my approach to DevOps and SRE.</p>
-      </div>
-
-      <article class="aviation-story-card">
-        <p class="card-kicker">OPERATING MODEL</p>
-        <h3>The same reliability mindset carried forward.</h3>
-        <p class="story-copy">Aircraft maintenance taught me to respect procedure, isolate faults quickly, validate every corrective action, and treat reliability as something earned through discipline. That same logic is now how I approach cloud infrastructure, observability, CI/CD, and production change.</p>
-        <div class="reliability-map">
-          <div><strong>Aircraft Maintenance</strong><span>Inspect</span><span>Diagnose</span><span>Correct</span><span>Validate</span><span>Return to Service</span></div>
-          <div><strong>DevOps / SRE</strong><span>Monitor</span><span>Detect</span><span>Remediate</span><span>Validate</span><span>Return to Healthy</span></div>
-        </div>
-      </article>
-    </section>
-
-    <section id="education" class="section-shell section-block">
-      <div class="section-heading"><p>08 · EDUCATION</p><h2>Engineering foundation and security training.</h2></div>
-      <div class="education-grid"><article class="education-card"><p class="card-kicker">CERTIFICATION · 2026</p><h3>AWS Certified Solutions Architect Associate</h3><p class="education-school">Amazon Web Services</p><p>Cloud architecture, networking, security and resilient infrastructure.</p><div class="tags"><span>AWS</span><span>Cloud Architecture</span><span>Security</span></div></article>
-        <article class="education-card"><p class="card-kicker">SEP 2014 → JUL 2018</p><h3>Bachelor of Engineering, Aeronautical Engineering</h3><p class="education-school">The University of Salford</p><div class="tags"><span>Problem Solving</span><span>Teamwork</span><span>Systems Thinking</span></div></article>
-        <article class="education-card"><p class="card-kicker">CERTIFICATE · DEC 2023</p><h3>Information Security Certificate</h3><p class="education-school">Dallas College</p><div class="tags"><span>Computer Science</span><span>Problem Solving</span><span>Security</span></div></article>
-        <article class="education-card"><p class="card-kicker">ADDITIONAL STUDY</p><h3>Cyber / Electronic Operations and Warfare</h3><p class="education-school">Dallas College</p><div class="tags"><span>Cyber Operations</span><span>Electronic Warfare</span><span>Technical Analysis</span></div></article>
-      </div>
-    </section>
-
-    <section class="section-shell section-block">
-      <div class="section-heading"><p>09 · ENGINEERING PRINCIPLES</p><h2>How I approach production systems.</h2></div>
-      <div class="principles-grid"><blockquote><span>01</span>Automate repeated work, but understand the failure mode before automating it.</blockquote><blockquote><span>02</span>A deployment is not complete when the pipeline turns green. It is complete when production is healthy.</blockquote><blockquote><span>03</span>Observability should help an engineer decide what to do next, not simply generate more alerts.</blockquote><blockquote><span>04</span>Good DevOps means ownership across delivery, reliability, security, operations, and recovery.</blockquote></div>
-    </section>
-
-    <section id="contact" class="section-shell contact-section"><div><p class="card-kicker">LET'S BUILD RELIABLE SYSTEMS</p><h2>Let’s talk about DevOps, cloud and platform reliability.</h2><p class="contact-copy">Based in St. Louis, Missouri. Connect through LinkedIn or review my résumé and GitHub.</p></div><div class="contact-actions"><a class="btn primary resume-download" href="#">Download résumé</a><a class="btn ghost" href="https://www.linkedin.com/in/john-isemede-/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a class="btn ghost" href="https://github.com/ohioze" target="_blank" rel="noreferrer">GitHub ↗</a></div></section>
   </main>
-
-  <footer><span>© <span id="year"></span> John Isemede</span><span>DevOps · SRE · Cloud Engineering</span></footer>
-  <nav class="mobile-nav" aria-label="Mobile"><a href="#impact">Impact</a><a href="#automation">Automation</a><a href="#projects">Work</a>
-      <a href="#code">Code</a><a href="#experience">Experience</a><a href="#aviation">Aviation</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
-  <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.2/dist/jspdf.umd.min.js"></script>
-  <script src="script.js?v=20261230-1"></script>
+  <footer class="wrap"><span>© <span id="year">2026</span> John Isemede</span><a href="#top">Back to the top</a>
+    <small>The jet and sky are made with AI. The aircraft engraved on the degree is drawn from the open <a href="https://github.com/YV3399/737-800YV" target="_blank" rel="noreferrer">737-800YV model</a> (GPL 2.0).</small></footer>
+  <p id="toast" role="status"></p>
+  <script src="resume.js?v=20261230-6"></script>
+  <script src="site.js?v=20261230-6"></script>
 </body>
 </html>
-

@@ -21,7 +21,7 @@ jobs:
       - name: HTML is valid
         run: npx --yes html-validate@9 index.html 404.html
       - name: JavaScript parses
-        run: node --check script.js
+        run: node --check site.js && node --check resume.js
       - name: Links work
         uses: lycheeverse/lychee-action@v2
         with:
