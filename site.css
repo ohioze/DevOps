@@ -47,7 +47,7 @@ i,u,s,em,q{font-style:normal;text-decoration:none}q{quotes:none}
 .sky::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(238,241,246,.96),rgba(238,241,246,.84) 24%,rgba(238,241,246,.3) 44%,transparent 60%)}
 .jet{position:absolute;z-index:2;right:-.5vw;top:53%;width:min(61vw,132vh);aspect-ratio:1500/755;transform:translate3d(var(--jx,0),calc(-50% + var(--jy,0px)),0) rotate(var(--jr,0deg)) scale(var(--js,1));transform-origin:72% 6%}
 .jet>*{position:absolute;inset:0;width:100%;height:100%;max-width:none}.jet canvas{visibility:hidden}.jet.rolling canvas{visibility:visible}.jet.rolling img{visibility:hidden}
-.near{position:absolute;z-index:3;right:-12%;bottom:-24%;width:58%;max-width:none;transform:translate3d(var(--cx,0),var(--cy,0),0) scale(var(--cs,1))}
+.near{position:absolute;z-index:3;right:-12%;bottom:-24%;width:58%;max-width:none;transform:translate3d(var(--cx,0),var(--cy,0),0) scale(var(--cs,1));-webkit-mask-image:linear-gradient(#000 60%,transparent);mask-image:linear-gradient(#000 60%,transparent)}
 .hero .btn.line,.dawn .btn.line{background:rgba(255,255,255,.55);border-color:var(--ink);color:var(--ink)}
 .hero .btn,.dawn .btn{box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 10px 20px -12px rgba(18,20,58,.6)}
 .hero-copy,.legs{position:relative;grid-area:1/1;z-index:3}
