@@ -4,13 +4,11 @@ const nav = document.querySelector('.mobile-nav');
 btn?.addEventListener('click', () => {
   const open = nav.classList.toggle('open');
   btn.setAttribute('aria-expanded', String(open));
-  nav.setAttribute('aria-hidden', String(!open));
 });
 
 nav?.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
   nav.classList.remove('open');
   btn.setAttribute('aria-expanded', 'false');
-  nav.setAttribute('aria-hidden', 'true');
 }));
 
 document.querySelector('#year').textContent = new Date().getFullYear();
@@ -168,7 +166,7 @@ if (automationSection && 'IntersectionObserver' in window) {
 async function fetchLiveDeploymentStatus() {
   const statusEl = document.querySelector('#github-run-status');
   try {
-    const response = await fetch('https://api.github.com/repos/ohioze/DevOps/actions/runs?per_page=1', {
+    const response = await fetch('https://api.github.com/repos/ohioze/DevOps/actions/workflows/deploy-pages.yml/runs?branch=main&per_page=1', {
       headers: { 'Accept': 'application/vnd.github+json' }
     });
     if (!response.ok) throw new Error(`GitHub API ${response.status}`);
@@ -287,12 +285,12 @@ function generateResumePdf() {
   y += 6.5;
   doc.setFontSize(10.2);
   doc.setTextColor(90, 90, 90);
-  doc.text('CLOUD DELIVERY ENGINEER | DEVOPS | CLOUD RELIABILITY', 108, y, { align: 'center' });
+  doc.text('DEVOPS ENGINEER | AWS | TERRAFORM | CI/CD', 108, y, { align: 'center' });
   y += 5.4;
   doc.setFont('helvetica', 'normal');
   doc.setFontSize(9);
   doc.setTextColor(...dark);
-  doc.text('St. Louis, MO  |  682-727-7141', 108, y, { align: 'center' });
+  doc.text('St. Louis, MO', 108, y, { align: 'center' });
   y += 4.2;
   const links = [
     ['ohioisemede@gmail.com', 'mailto:ohioisemede@gmail.com'],
@@ -322,7 +320,7 @@ function generateResumePdf() {
   y += 3;
 
   section('Professional Summary');
-  body('Cloud Delivery Engineer with hands-on experience building and supporting AWS infrastructure, delivery automation, and production operations. Solely owned an assigned work deliverable from infrastructure and automation through pre-production validation, testing, and production deployment. Experienced with Terraform, Ansible, GitLab CI/CD, Python and Bash, observability, security controls, and release validation in financial services environments.');
+  body('DevOps Engineer with hands-on experience building and supporting AWS infrastructure, delivery automation, and production operations. Owns assigned work from infrastructure and automation through testing and production deployment. Experienced with Terraform, Ansible, GitLab CI/CD, Python and Bash, observability, security controls, and release validation in financial services environments.');
 
   section('Technical Expertise');
   [
@@ -342,7 +340,7 @@ function generateResumePdf() {
   doc.text('St. Louis, Missouri', left, y);
   y += 4.5;
   [
-    'Solely owned an assigned work deliverable end to end, taking it from infrastructure and automation through pre-production validation, testing, and production deployment.',
+    'Owned an assigned delivery workflow end to end, from infrastructure and automation through pre-production validation, testing, and production deployment.',
     'Build and support AWS infrastructure using Terraform and Ansible, with changes validated through controlled delivery and operational procedures.',
     'Develop and maintain GitLab CI/CD workflows with review and validation steps that support repeatable releases and production readiness.',
     'Automate cloud operations, patching, and compliance reporting with Python, Boto3, Bash, and related infrastructure tooling.',
@@ -352,19 +350,18 @@ function generateResumePdf() {
   ].forEach(bullet);
   pageFooter(1);
 
-  // Page two keeps the Cloud Delivery Engineer template's running header and page number.
+  // Page two repeats the name and title, with a page number.
   doc.addPage();
   y = 17;
   doc.setFont('helvetica', 'bold');
   doc.setFontSize(9.5);
   doc.setTextColor(90, 90, 90);
-  doc.text('JOHN ISEMEDE  |  CLOUD DELIVERY ENGINEER', right, y, { align: 'right' });
+  doc.text('JOHN ISEMEDE  |  DEVOPS ENGINEER', right, y, { align: 'right' });
   y += 12;
 
   section('Selected Delivery Highlights');
   body('Examples of assigned platform work, described without internal system names or operational identifiers.', 9);
   [
-    'Solely owned the assigned work deliverable through infrastructure setup, automation, pre-production validation, testing, and production deployment.',
     'Improved delivery controls by adding automated review and security checks to software change workflows.',
     'Standardized monitoring configuration through reusable infrastructure code for cloud service alerts.',
     'Automated recurring cloud compliance reporting and organized results for operational review.',
@@ -373,7 +370,19 @@ function generateResumePdf() {
     'Contributed to migration of enterprise scheduling workloads to AWS and helped resolve connectivity issues during rollout.'
   ].forEach(bullet);
 
+  section('Projects and Training');
+  [
+    'Terraform static site (github.com/ohioze/MYS3BUCKETPROJECT): private S3 bucket behind CloudFront, with validation in GitHub Actions.',
+    'Kubernetes rollout restart tool in Go (github.com/ohioze/Figure_Assessment): graceful restarts of matching workloads, with tests and a dry run.',
+    'NoroTech side projects and boot camps: Jenkins pipelines with multi-branch builds, EC2, Ansible, and dashboards in Datadog and New Relic.'
+  ].forEach(bullet);
+
+  section('Earlier Career');
+  role('Air First | Aircraft Maintenance Technician', 'Oct 2020 – Aug 2021');
+  role('Nigerian Air Force | Aircraft Maintenance Technician', 'Dec 2018 – Oct 2020');
+
   section('Education');
+  role('Dallas College | A.A.S., Cybersecurity', 'Jan 2022 – May 2025');
   role('University of Salford | B.Eng., Aerospace / Aeronautical Engineering', 'Sep 2014 – Jul 2018');
   doc.setFont('helvetica', 'italic');
   doc.setFontSize(8.8);
@@ -395,7 +404,7 @@ function generateResumePdf() {
   ].forEach(skill);
 
   pageFooter(2);
-  doc.save('John_Isemede_Cloud_Delivery_Engineer_Resume.pdf');
+  doc.save('John_Isemede_DevOps_Engineer_Resume.pdf');
 }
 
 document.querySelectorAll('.resume-download').forEach(link => {
