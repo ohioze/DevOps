@@ -1,5 +1,5 @@
 .aviation-section { position: relative; }
-.aviation-section::before { content: ""; position: absolute; inset: 90px -80px auto -80px; height: 520px; background: radial-gradient(circle at 50% 30%, rgba(117,240,167,.08), transparent 62%); pointer-events: none; z-index: -1; }
+.aviation-section::before { content: ""; position: absolute; inset: 90px 0 auto 0; height: 520px; background: radial-gradient(circle at 50% 30%, rgba(117,240,167,.08), transparent 62%); pointer-events: none; z-index: -1; }
 .aviation-feature-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: stretch; }
 .aviation-video-card, .aviation-story-card { border: 1px solid var(--line); border-radius: 22px; background: linear-gradient(160deg, rgba(255,255,255,.035), rgba(255,255,255,.012)); overflow: hidden; }
 .aviation-video-card { padding: 18px; display: flex; flex-direction: column; }

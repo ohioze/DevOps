@@ -1,0 +1,30 @@
+name: Site checks
+
+on:
+  pull_request:
+  workflow_call:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 13 * * 1"
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: HTML is valid
+        run: npx --yes html-validate@9 index.html 404.html
+      - name: JavaScript parses
+        run: node --check script.js
+      - name: Links work
+        uses: lycheeverse/lychee-action@v2
+        with:
+          # LinkedIn turns automated visitors away, so it can't be checked here.
+          args: --no-progress --root-dir "${{ github.workspace }}" --exclude linkedin.com --exclude social-preview.png --exclude fonts.googleapis.com --exclude fonts.gstatic.com index.html 404.html README.md
+          fail: true
