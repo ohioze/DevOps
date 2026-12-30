@@ -389,13 +389,6 @@ function generateResumePdf() {
   doc.setTextColor(90, 90, 90);
   doc.text('Salford, United Kingdom', left, y);
   y += 5.5;
-  role('Pima Community College | A.A.S., Airframe Mechanics', 'Aug 2021 – Dec 2021');
-  doc.setFont('helvetica', 'italic');
-  doc.setFontSize(8.8);
-  doc.setTextColor(90, 90, 90);
-  doc.text('Tucson, Arizona', left, y);
-  y += 5.5;
-
   section('Certifications and Training');
   [
     'AWS: AWS Certified Solutions Architect – Associate, 2026',
