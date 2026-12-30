@@ -382,7 +382,7 @@ function generateResumePdf() {
   role('Nigerian Air Force | Aircraft Maintenance Technician', 'Dec 2018 – Oct 2020');
 
   section('Education');
-  role('University of Salford | B.Eng., Aerospace / Aeronautical Engineering', 'Sep 2014 – Jul 2018');
+  role('University of Salford | B.Eng., Aeronautical Engineering', 'Sep 2014 – Jul 2018');
   doc.setFont('helvetica', 'italic');
   doc.setFontSize(8.8);
   doc.setTextColor(90, 90, 90);
